@@ -103,14 +103,14 @@ cookieconsent.run({
   
 <style>html{ scroll-behavior: smooth; }</style>
 <!-- Seasonal themes. Switch on and off by date (UK time), so nothing needs pushing on the day.
-     Valentine's: 7-14 February.  Halloween: 30-31 October.  Christmas: 15 November - 2 January.
+     Valentine's: 7-14 February.  Halloween: 30-31 October.  Christmas: 14 November - 2 January.
      Preview any time by adding ?season=valentine, ?season=halloween or ?season=christmas to a page address. -->
 <script>
 (function () {
   var forced = new URLSearchParams(location.search).get("season");
   var p = new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/London", month: "numeric", day: "numeric" }).formatToParts(new Date());
   var m = +p.find(function (x) { return x.type === "month"; }).value, d = +p.find(function (x) { return x.type === "day"; }).value;
-  var season = forced || ((m === 10 && d >= 30) ? "halloween" : ((m === 11 && d >= 15) || m === 12 || (m === 1 && d <= 2)) ? "christmas" : (m === 2 && d >= 7 && d <= 14) ? "valentine" : "");
+  var season = forced || ((m === 10 && d >= 30) ? "halloween" : ((m === 11 && d >= 14) || m === 12 || (m === 1 && d <= 2)) ? "christmas" : (m === 2 && d >= 7 && d <= 14) ? "valentine" : "");
   if (!season || season === "none") return;
   document.documentElement.classList.add("season-" + season);
   var still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -299,7 +299,7 @@ cookieconsent.run({
 <p class="links">
 <a href="santa/" class="btn-play">🎅 Help Santa deliver</a> &nbsp; <a href="downloads/santa-christmas-eve-journey-A3.pdf">Download the A3 print (PDF)</a>
 </p>
-<p>In the game, kids help Santa by tapping the place where midnight arrives next. If they pick a place too early, it tells them what time it still is there.</p>
+<p>In the game, Santa flies west from house to house. Little elves (3 and up) tap the house that glows, and Santa drops a present down the chimney, with sleigh bells and a “Merry Christmas” in the local language. Big elves find each place by its name.</p>
 <section id="off-to-lapland" class="level3">
 <h3 class="anchored" data-anchor-id="off-to-lapland">Off to Lapland?</h3>
 <p>Where to go in Finnish Lapland with kids in winter: Santa Claus Village on the Arctic Circle, polar bears at Ranua, the SnowCastle in Kemi, husky rides and the Sámi museum in Inari. Another one from day 10 of the #30DayMapChallenge, made by prompting AI only.</p>
@@ -396,7 +396,7 @@ cookieconsent.run({
 <p class="links">
 <a href="santa/" class="btn-play">🎅 Help Santa deliver</a> &nbsp; <a href="downloads/santa-christmas-eve-journey-A3.pdf">Download the A3 print (PDF)</a>
 </p>
-<p>In the game, kids help Santa by tapping the place where midnight arrives next. If they pick a place too early, it tells them what time it still is there.</p>
+<p>In the game, Santa flies west from house to house. Little elves (3 and up) tap the house that glows, and Santa drops a present down the chimney, with sleigh bells and a “Merry Christmas” in the local language. Big elves find each place by its name.</p>
 </section>
 <section id="winter-finnish-lapland-with-kids" class="level3 xmas-off">
 <h3 class="anchored" data-anchor-id="winter-finnish-lapland-with-kids">Winter: Finnish Lapland with kids</h3>
