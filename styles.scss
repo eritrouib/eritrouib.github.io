@@ -137,3 +137,21 @@ html.season-valentine {
 .valentine-only { display: none; }
 html.season-valentine .valentine-only { display: block; }
 html.season-valentine .valentine-off { display: none; }
+
+// Christmas corner and Santa's flying sleigh (added by seasons.html)
+.xmas-deco { z-index: 1030; }
+.xmas-corner { display: inline-flex; align-items: flex-end; height: 44px; margin: 0 4px 0 2px; pointer-events: none; align-self: center; }
+.xmas-deco .xmas-corner { position: fixed; left: 10px; bottom: 6px; }
+.xmas-tree svg { height: 44px; width: auto; display: block; }
+.xmas-elf svg { height: 27px; width: auto; display: block; margin-left: -3px; }
+.xmas-tree .tl { animation: twinkle 1.4s ease-in-out infinite alternate; }
+.xmas-tree .t2 { animation-delay: .45s; } .xmas-tree .t3 { animation-delay: .9s; }
+@keyframes twinkle { from { opacity: 1; } to { opacity: .25; } }
+.xmas-elf .wave { transform-box: fill-box; transform-origin: 0% 100%; animation: elf-wave .5s ease-in-out infinite alternate; }
+@keyframes elf-wave { from { transform: rotate(-12deg); } to { transform: rotate(14deg); } }
+.xmas-sleigh { position: fixed; top: 74px; left: 100%; width: 150px; animation: sleigh-fly 26s linear infinite; animation-delay: 3s; }
+.xmas-sleigh svg { width: 100%; height: auto; display: block; animation: sleigh-bob 1.6s ease-in-out infinite alternate; }
+@keyframes sleigh-fly { 0% { transform: translateX(0); } 45% { transform: translateX(calc(-100vw - 170px)); } 100% { transform: translateX(calc(-100vw - 170px)); } }
+@keyframes sleigh-bob { from { transform: translateY(0) rotate(-2deg); } to { transform: translateY(10px) rotate(2deg); } }
+@media (max-width: 700px) { .xmas-corner { height: 38px; } .xmas-tree svg { height: 38px; } .xmas-elf svg { height: 23px; } .xmas-sleigh { width: 104px; top: 64px; } }
+@media print { .xmas-deco { display: none; } }
