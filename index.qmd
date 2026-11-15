@@ -13,7 +13,7 @@ listing:
 ---
 
 ::: {.lead-intro}
-I'm Eriola, a Government Operational Researcher and geospatial analyst. I've worked with quantitative, geospatial and statistical methods for more than 15 years, in government, academia and the private sector. Here I share my projects and write about making messy data clear, explaining uncertainty, and how AI is changing the way I work with spatial data.
+I'm Eriola, an Operational Researcher and geospatial analyst. I've worked with quantitative, geospatial and statistical methods for more than 15 years, in government, academia and the private sector. Here I share my projects and write about making messy data clear, explaining uncertainty, and how AI is changing the way I work with spatial data.
 :::
 
 ## Featured projects
