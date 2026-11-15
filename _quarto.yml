@@ -13,6 +13,7 @@ project:
     - cartoonography/deer/credits.csv
     - cartoonography/london/index.html
     - cartoonography/santa/index.html
+    - projects-media/*
 
 website:
   title: "@ET"
