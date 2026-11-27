@@ -53,6 +53,14 @@ The Netherlands has so many windmills that you could almost draw the country wit
 
 <p class="links">Prints are available to buy: see the <a href="../about.qmd">About</a> page to get in touch.</p>
 
+### UK in songs (2026)
+
+Eighteen British hits pinned to the streets, hills and harbours they are named after, from Penny Lane to the Mull of Kintyre. Tap a pin to hear a short preview, or play the whole journey from Winchester up to Kintyre.
+
+[![**UK in songs.** Tap the map to open it. Coastline: Natural Earth.](img/uk-songs-map.jpg){fig-alt="A blue map of the UK with orange pins on places named in songs, and a panel listing the songs"}](songs/)
+
+<p class="links"><a href="songs/" class="btn-play">🎵 Open the songs map</a></p>
+
 ### Just for fun
 
 Imaginary maps that started as a joke at home. One map led to another.

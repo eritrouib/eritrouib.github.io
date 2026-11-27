@@ -14,6 +14,7 @@ project:
     - cartoonography/london/index.html
     - cartoonography/santa/index.html
     - projects-media/*
+    - cartography/songs/index.html
 
 website:
   title: "@ET"
