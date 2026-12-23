@@ -52,6 +52,48 @@ A world map of mothers who die in pregnancy or childbirth. Hover over a country 
 
 Prints of these are available to buy: see the [About](../about.qmd) page to get in touch.
 
+### Black and white
+
+::: {.map-grid}
+::: {.map-card}
+![](img/aegean-depth-lines.jpg){group="posters" fig-alt="Black and white poster of the Aegean and Ionian seas drawn as depth lines, crowded along the Hellenic Trench, with the land left white" description="The Aegean, below the surface. Each line is a depth of the sea floor, every 100 metres, with a thicker line every 1,000 metres. The lines crowd along the Hellenic Trench, down to the Calypso Deep. Bathymetry: EMODnet Digital Terrain Model. Projection: Greek Grid."}
+
+<p class="card-title">The Aegean, below the surface <span>2026</span></p>
+<p class="card-text">The sea floor in depth lines. Where they crowd, it drops fast: down to 5,000 m off Pylos.</p>
+:::
+
+::: {.map-card}
+![](img/waterlines-ireland.jpg){group="posters" fig-alt="Black island of Ireland with rings of fine lines in the sea following its coast" description="Ireland, in waterlines: rings of lines in the sea that follow the coast, like the old engraved sea charts. Coastline: Natural Earth. Projection: Irish Transverse Mercator."}
+
+<p class="card-title">Waterlines: Ireland <span>2026</span></p>
+<p class="card-text">The island in black, with rings in the sea that follow every bay.</p>
+:::
+
+::: {.map-card}
+![](img/waterlines-italy.jpg){group="posters" fig-alt="Black map of Italy with rings of fine lines across the Mediterranean" description="Italy, in waterlines. Coastline: Natural Earth. Projection: RDN2008 / Italy zone."}
+
+<p class="card-title">Waterlines: Italy <span>2026</span></p>
+<p class="card-text">The rings fill the seas between Italy, its islands and its neighbours.</p>
+:::
+
+::: {.map-card}
+![](img/waterlines-iceland.jpg){group="posters" fig-alt="Black map of Iceland with rings of fine lines around its fjords" description="Iceland, in waterlines. Coastline: Natural Earth. Projection: ISN93 / Lambert 1993."}
+
+<p class="card-title">Waterlines: Iceland <span>2026</span></p>
+<p class="card-text">Fjords everywhere, and the rings follow every one of them.</p>
+:::
+
+::: {.map-card}
+![](img/life-on-the-go.jpg){group="posters" fig-alt="Black and white map of Europe with Albania, Greece and the UK hatched" description="Life on the go. Elbasan, Athens, London: the places I've called home, in black and white. Data: Natural Earth. Projection: ETRS89 Lambert Azimuthal Equal Area."}
+
+<p class="card-title">Life on the go <span>2026</span></p>
+<p class="card-text">Elbasan, Athens, London: the places I've called home, in black and white.</p>
+:::
+
+:::
+
+### In colour
+
 ::: {.map-grid}
 ::: {.map-card}
 ![](img/netherlands-windmills.jpg){group="posters" fig-alt="Old-style map of the Netherlands with over a thousand small red windmills" description="The Netherlands, land of windmills. A small windmill on each of the 1,231 traditional mills in OpenStreetMap, on land coloured by height from the EMODnet Digital Terrain Model. Heights: EMODnet DTM. Windmills: © OpenStreetMap contributors."}
@@ -81,12 +123,6 @@ Prints of these are available to buy: see the [About](../about.qmd) page to get 
 <p class="card-text">The same style across the Athens basin, down to the sea at Piraeus.</p>
 :::
 
-::: {.map-card}
-![](img/life-on-the-go.jpg){group="posters" fig-alt="Black and white map of Europe with Albania, Greece and the UK hatched" description="Life on the go. Elbasan, Athens, London: the places I've called home, in black and white. Data: Natural Earth. Projection: ETRS89 Lambert Azimuthal Equal Area."}
-
-<p class="card-title">Life on the go <span>2026</span></p>
-<p class="card-text">Elbasan, Athens, London: the places I've called home, in black and white.</p>
-:::
 :::
 
 ## Just for fun
