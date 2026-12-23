@@ -15,6 +15,7 @@ project:
     - cartoonography/santa/index.html
     - projects-media/*
     - cartography/songs/index.html
+    - cartography/birth/index.html
 
 website:
   title: "@ET"
