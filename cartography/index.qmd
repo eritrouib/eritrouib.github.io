@@ -41,10 +41,10 @@ A world map of mothers who die in pregnancy or childbirth. Hover over a country 
 :::
 
 ::: {.map-card}
-[![](../projects-media/christmas-markets.jpg){fig-alt="A dark night map of Europe with 29 glowing Christmas market lights"}](christmas-markets.qmd)
+[![](../projects-media/christmas-markets.jpg){fig-alt="A dark night map of Europe with 35 glowing Christmas market lights"}](christmas-markets.qmd)
 
 <p class="card-title"><a href="christmas-markets.qmd">Christmas markets through time</a> <span>2026</span></p>
-<p class="card-text">29 markets, lit up in the order they first appear in records. A video, with sources for each one.</p>
+<p class="card-text">35 markets, lit up in the order they first appear in records. A video, with sources for each one.</p>
 :::
 :::
 

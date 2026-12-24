@@ -1,20 +1,24 @@
 ---
 title: "Christmas markets through time"
-description: "29 well-known Christmas markets across Europe, from Vienna and Dresden to Barcelona, Madrid and Bologna, lit up in the order they first appear in records."
+description: "35 well-known Christmas markets across Europe, from Vienna and Dresden to Wrocław, Barcelona and Budapest, lit up in the order they first appear in records."
 image: ../projects-media/christmas-markets.jpg
 ---
 
-Christmas markets are older than most people think. This map lights up 29 well-known markets in the order they first appear in records, starting with a "December market" said to be from 1298 in Vienna and ending with Zagreb in 2014.
+Christmas markets are older than most people think. This map lights up 35 well-known markets in the order they first appear in records, starting with a "December market" said to be from 1298 in Vienna and ending with Zagreb in 2014.
 
 They started in German-speaking towns and stayed there for a long time. France had Strasbourg from 1570, but the UK only got its first German-style market in Lincoln in 1982. After that they spread fast.
 
 The south has its own story. Spain and Italy have very old Christmas fairs, but they grew around a saint's day and the nativity scene rather than mulled wine and wooden huts. Barcelona's Fira de Santa Llúcia is recorded from 1786, Madrid's Plaza Mayor has had its market since 1860, and Bologna's Fiera di Santa Lucia goes back to the late 1500s. These are harder to date to one exact year, so I have marked them carefully below.
 
+Central and Eastern Europe has a rich story too, and readers kindly sent me sources for it. Wrocław's first Christmas market is dated to 1566, earlier than the oldest record for Nuremberg. Gdańsk had Christmas stalls by St Mary's Basilica from the 1600s, and a picture from 1840 shows Christmas stalls on Prague's Old Town Square. Many of these markets stopped during the Second World War and the communist years, so the markets you visit today are often much younger: Wrocław's came back in 2008, Kraków's started around 1990 and Budapest's in 1998.
+
+One thing that's easy to mix up: Kraków's market square has fairs recorded from 1310, but nobody can say whether any of them were Christmas fairs. So on the map, Kraków goes with its modern Christmas market. Prague is similar: its square has been a marketplace since the 10th century, so I used the first sign of Christmas stalls I could find, a picture from 1840.
+
 ```{=html}
 <video controls muted playsinline preload="none" poster="../projects-media/christmas-markets.jpg" style="width:100%;max-width:440px;border-radius:8px;display:block;margin:.6rem 0"><source src="../projects-media/christmas-markets.mp4" type="video/mp4"></video>
 ```
 
-## The 29 markets
+## The 35 markets
 
 The years are the first time each market shows up in records, which is not always the year it really started. Some dates are disputed, and I say so where they are. There are thousands of Christmas markets today: Berlin alone has more than 70. These are some of the best known.
 
@@ -32,21 +36,27 @@ The years are the first time each market shows up in records, which is not alway
 | 1521 | **Sélestat**, France | Not a market: the oldest written mention of a Christmas tree, a town account book of 21 December 1521, kept in the Humanist Library. | [link](https://www.selestat-haut-koenigsbourg.com/en/lei/detail/113/222004799/1883/1521-aux-origines-du-sapin-de-noel-selestat.htm) |
 | 1523 | **Stockholm**, Sweden | A first Christmas market on Stortorget square. The current one dates from 1837. | [link](https://www.thelocal.se/20191120/christmas-markets-in-sweden-2019) |
 | 1540 | **Berlin**, Germany | Holiday bazaars as early as 1540. | [link](https://www.nationalgeographic.com/travel/article/german-christmas-markets-nazis-tradition) |
+| 1566 | **Wrocław**, Poland | A historian of the city dates the first Christmas market to 1566, with a dozen stalls. Older than the oldest record for Nuremberg. It stopped with the Second World War, and today's market has run since 2008. | [link](https://www.wroclaw.pl/dla-mieszkanca/oto-hity-jarmarku-w-dawnym-wroclawiu-kielbasy-marcepany-dla-krezusow-zas-szampany), [link](https://wroclaw.tvp.pl/90141231/historia-i-znaczenie-wroclawskiego-jarmarku-bozonarodzeniowego) |
 | 1570 | **Strasbourg**, France | The Christkindelsmärik, for a long time the only Christmas market in France. | [link](https://noel.strasbourg.eu/en/w/the-christkindelsmarik-magazine) |
 | late 1500s | **Bologna**, Italy | The Antica Fiera di Santa Lucia, the city's oldest Christmas fair. Its roots go back to the late 16th century, when Pope Gregory XIII gave the city a relic of Saint Lucy. No exact year, so the map places it at about 1580. | [link](https://www.bolognawelcome.com/home/vivi/shopping/tipologia-di-acquisto/mercati/fiera-di-santa-lucia/) |
+| 1600s | **Gdańsk**, Poland | Christmas stalls by St Mary's Basilica from the 17th century: the longest documented history in Poland. No exact year, so the map places it at 1600. | [link](https://dzieje.pl/wiadomosci/jarmarki-bozonarodzeniowe-w-polsce-kilkaset-lat-tradycji-i-nowe-wyzwania) |
 | 1628 | **Nuremberg**, Germany | The oldest proof is a gift box “sent at the Christkindlesmarkt of 1628”. | [link](https://tourismus.nuernberg.de/fileadmin/dokumente/presse/Allgemeine_Pressetexte/Bausteine/Bausteine_aktuell_Englisch/24__Chronicle_of_the_Nuremberg_Christmas_Market.pdf) |
 | 1692 | **Stuttgart**, Germany | First mentioned in the city's records. | [link](https://www.stuttgarter-weihnachtsmarkt.de/en/general/history/) |
 | 1786 | **Barcelona**, Spain | The Fira de Santa Llúcia in front of the cathedral. 1786 is the earliest recorded reference, so it may be older. | [link](https://barcelona.cat/culturapopular/en/noticia/437838) |
 | 1820 | **Cologne**, Germany | Its first recorded market, the Nicolaimarkt. | [link](https://www.aol.com/news/why-croatias-capital-wants-hold-010546625.html) |
+| 1840 | **Prague**, Czechia | A picture from 1840 shows Christmas stalls on Old Town Square. The market is probably older, but I couldn't find an earlier date. In 1879 the city banned market stalls from the square. | [link](https://www.threads.com/@praguemorningcz/post/DgaJQBPAmnS/) |
 | 1860 | **Madrid**, Spain | The city council moves the Christmas market to the Plaza Mayor for good. It had been held in nearby streets before that. | [link](https://thediplomatinspain.com/en/2021/12/27/history-of-the-christmas-market-in-madrids-plaza-mayor/) |
 | 1978 | **Basel**, Switzerland | Started as a private market on Claraplatz; the city took it over a year later. | [link](https://ljgolden.substack.com/p/christmas-market-grinch) |
 | 1982 | **Lincoln**, UK | The UK's first German-style Christmas market. | [link](https://frenchmoments.eu/christmas-markets-in-the-uk/) |
+| c. 1990 | **Kraków**, Poland | Today's market on the Main Square started around 1990: a 2017 study says it had been running for almost 30 years. Fairs on the square go back to 1310, but there is no record that they were Christmas fairs. | [link](https://rcin.org.pl//Content/64935/PDF/WA308_84222_P714_W-poszukiwaniu-uzyte_I.pdf), [link](https://dzieje.pl/wiadomosci/jarmarki-bozonarodzeniowe-w-polsce-kilkaset-lat-tradycji-i-nowe-wyzwania) |
 | 1991 | **Bolzano**, Italy | The first of Italy's modern Christmas markets. | [link](https://en.wikipedia.org/wiki/Christmas_market) |
 | 1993 | **Trento**, Italy | The Christmas market in Piazza Fiera starts. | [link](https://en.wikipedia.org/wiki/Christmas_in_Italy) |
 | 1994 | **Copenhagen**, Denmark | Tivoli opens as a Christmas market. | [link](https://www.irishtimes.com/life-and-style/travel/europe/marzipan-and-mulled-wine-1.673754) |
 | 1997 | **Birmingham**, UK | Frankfurt brings its market to Birmingham. It became a yearly event from 2001. | [link](https://staycity.com/blog/birmingham-christmas-markets) |
 | 1998 | **Manchester**, UK | The first market, in St Ann's Square. Some sources say 1999; the city council says 1998. | [link](https://www.manchester.gov.uk/news/article/9810/manchesters_world-famous_christmas_market_are_now_open) |
+| 1998 | **Budapest**, Hungary | The Christmas fair on Vörösmarty Square, held every year since 1998. | [link](https://dailynewshungary.com/the-history-of-christmas-fairs-and-vorosmarty-square/) |
 | 1999 | **Edinburgh**, UK | A Christmas fair starts in Princes Street Gardens. | [link](https://en.wikipedia.org/wiki/Winter_wonderland) |
+| 2001 | **Brussels**, Belgium | Winter Wonders (Plaisirs d'Hiver) is created, according to the city's own magazine. | [link](https://www.bruxelles.be/sites/default/files/bxl/Brusseleir_202_accFR.pdf) |
 | 2007 | **Sibiu**, Romania | Romania's first traditional Christmas market. | [link](https://en.wikipedia.org/wiki/Christmas_market) |
 | 2014 | **Zagreb**, Croatia | Advent in Zagreb, later voted Europe's best Christmas market three years running. | [link](https://www.aol.com/news/why-croatias-capital-wants-hold-010546625.html) |
 
